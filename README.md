@@ -5,9 +5,19 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r47. It uses the Android service, settings and JNI integration model
+1.44.05-r48. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Release r48 adds adjustable extra pauses between words (0–300 ms), after
+phrases (0–500 ms) and after sentences (0–1000 ms). All three default to 0 ms
+and use 10 ms steps. The engine provides its natural rhythm by default. Sonic
+processes the inserted silence with the rest of the generated audio.
+
+W r48 można ustawić dodatkowe przerwy między słowami (0–300 ms), po frazie
+(0–500 ms) i po zdaniu (0–1000 ms). Domyślna wartość to 0 ms, a krok wynosi
+10 ms. Przy zerze silnik zachowuje naturalny rytm mowy. Sonic przetwarza
+dodatkową ciszę razem z pozostałym dźwiękiem.
 
 Release r47 adds a ×1–×10 speed multiplier with a default of ×3, preserving existing
 preferences. Bundled voice data now use r47. Both Polish dictionaries correct the
