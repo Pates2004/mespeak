@@ -5,9 +5,13 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r51. It uses the Android service, settings and JNI integration model
+1.44.05-r52. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Release r52 pronounces both written l letters in “paullinia” and its forms.
+
+W r52 zapis ll w „paullinia” i jego odmianie jest czytany jako dwa l.
 
 Release r51 pronounces both spellings of the Polish plant name “paulinia”
 and “paullinia” with one l.
