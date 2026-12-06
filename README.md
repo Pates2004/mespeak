@@ -5,9 +5,15 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r49. It uses the Android service, settings and JNI integration model
+1.44.05-r50. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Release r50 fixes the Polish nasal consonant in words such as “przeciętna”
+and “pamiętna”. The optional dictionary reads SATA as a word.
+
+W r50 poprawiono nosowe „n” w słowach takich jak „przeciętna” i „pamiętna”.
+Słownik alternatywny czyta SATA jako słowo.
 
 Release r49 gives all three additional pauses the same range, 0–1000 ms
 with 10 ms steps and a default of 0 ms.
