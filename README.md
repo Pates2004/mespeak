@@ -5,9 +5,15 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r54. It uses the Android service, settings and JNI integration model
+1.44.05-r55. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Release r55 updates the optional Polish dictionary with more SD card
+abbreviations, including SDHC, microSDXC and miniSD.
+
+W r55 opcjonalny słownik literuje więcej oznaczeń kart SD,
+m.in. SDHC, microSDXC i miniSD.
 
 Release r54 extends the separate a and u vowels to every Polish word starting
 with Paulin. The optional dictionary spells additional technical abbreviations.
