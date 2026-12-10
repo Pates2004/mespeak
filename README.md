@@ -5,9 +5,15 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r53. It uses the Android service, settings and JNI integration model
+1.44.05-r54. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Release r54 extends the separate a and u vowels to every Polish word starting
+with Paulin. The optional dictionary spells additional technical abbreviations.
+
+W r54 a i u są czytane osobno w całej rodzinie zaczynającej się od Paulin.
+Słownik alternatywny literuje dodatkowe skróty techniczne.
 
 Release r53 pronounces separate a and u vowels in Paulin, Paulina,
 Paulinka and their inflections, regardless of capitalization.
