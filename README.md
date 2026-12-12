@@ -5,9 +5,15 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r56. It uses the Android service, settings and JNI integration model
+1.44.05-r57. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Release r57 pronounces separate a and u in nauszny, nauszne,
+nausznik and related words in both Polish dictionaries.
+
+W r57 oba polskie słowniki rozdzielają a i u w wyrazach nauszny,
+nauszne, nausznik i ich odmianach.
 
 Release r56 reads micro and mini as words in microSD, miniSD and
 related card names in the optional Polish dictionary. The SD designation
