@@ -5,9 +5,15 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r57. It uses the Android service, settings and JNI integration model
+1.44.05-r58. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Both Polish dictionaries in r58 pronounce separate e and u in forms
+such as kreuje, kreująca and wykreuje.
+
+W r58 oba polskie słowniki rozdzielają e i u w formach takich jak
+kreuje, kreująca i wykreuje.
 
 Release r57 pronounces separate a and u in nauszny, nauszne,
 nausznik and related words in both Polish dictionaries.
