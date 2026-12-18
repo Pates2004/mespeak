@@ -5,9 +5,15 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r58. It uses the Android service, settings and JNI integration model
+1.44.05-r59. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+In r59, both Polish dictionaries pronounce separate a and u in words
+such as hydraulik, hydraulika and hydrauliczny.
+
+W r59 oba polskie słowniki rozdzielają a i u w słowach takich jak
+hydraulik, hydraulika i hydrauliczny.
 
 Both Polish dictionaries in r58 pronounce separate e and u in forms
 such as kreuje, kreująca and wykreuje.
