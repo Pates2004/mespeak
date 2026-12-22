@@ -5,9 +5,13 @@
 [Polska dokumentacja](README.pl.md)
 
 `mespeak` is a 64-bit Android Text-to-Speech engine based on eSpeak
-1.44.05-r60. It uses the Android service, settings and JNI integration model
+1.44.05-r61. It uses the Android service, settings and JNI integration model
 from eSpeak NG, while the native synthesizer and voice data come from the
 reborn eSpeak 1.44.05 codebase, including its current Polish dictionary.
+
+Both Polish dictionaries in r61 restore the earlier pronunciation of the neutral word family.
+
+W r61 oba polskie słowniki przywracają wcześniejszą wymowę rodziny neutral.
 
 In r60, both Polish dictionaries pronounce separate vowels in
 words such as laurka, neutralny, naumyślnie and niezaufany.
